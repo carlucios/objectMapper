@@ -1,4 +1,11 @@
 package br.com.projeto.service;
 
-public interface getProducts {
+import br.com.projeto.model.Product;
+
+import java.util.List;
+import java.util.Optional;
+
+public interface GetProducts {
+
+    public Optional<List<Product>> execute();
 }
