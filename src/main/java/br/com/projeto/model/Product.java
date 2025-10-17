@@ -1,26 +1,51 @@
 package br.com.projeto.model;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
+import lombok.Data;
+import lombok.AllArgsConstructor;
+import lombok.NoArgsConstructor;
+
 import java.util.List;
 
-public record Product(
-        int id,
-        String title,
-        String description,
-        String category,
-        double price,
-        double discountPercentage,
-        double rating,
-        int stock,
-        List<String> tags,
-        String brand,
-        String sku,
-        double weight,
-        Dimensions dimensions,
-        String warrantyInformation,
-        String shippingInformation,
-        String availabilityStatus,
-        List<Review> reviews
-) {
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class Product {
+
+    @JsonProperty
+    private int id;
+    @JsonProperty
+    private String title;
+    @JsonProperty
+    private String description;
+    @JsonProperty
+    private String category;
+    @JsonProperty
+    private double price;
+    @JsonProperty
+    private double discountPercentage;
+    @JsonProperty
+    private double rating;
+    @JsonProperty
+    private int stock;
+    @JsonProperty
+    private List<String> tags;
+    @JsonProperty
+    private String brand;
+    @JsonProperty
+    private String sku;
+    @JsonProperty
+    private double weight;
+    @JsonProperty
+    private Dimensions dimensions;
+    @JsonProperty
+    private String warrantyInformation;
+    @JsonProperty
+    private String shippingInformation;
+    @JsonProperty
+    private String availabilityStatus;
+    @JsonProperty
+    private List<Review> reviews;
 
     @Override
     public String toString() {
@@ -43,5 +68,5 @@ public record Product(
                 " availabilityStatus: " + availabilityStatus + '\n' +
                 " reviews: " + reviews + '\n';
     }
-
 }
+
